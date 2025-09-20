@@ -1,0 +1,11 @@
+id,id_med1,id_med2,severidade,acao_recomendada,mecanismo
+100,1,2,"Significativa","Monitorar Atentamente","Aspirina aumenta o efeito anticoagulante da Varfarina."
+101,1,3,"Séria","Usar Alternativa","Ibuprofeno aumenta o risco de sangramento e antagoniza o efeito antiplaquetário da Aspirina."
+103,1,3,"Significativa","Monitorar Atentamente","Ambos aumentam a anticoagulação e o potássio sérico."
+104,1,12,"Significativa","Monitorar Atentamente","Sinergia farmacodinâmica, aumentando o risco de sangramento."
+105,2,3,"Significativa","Monitorar Atentamente","Sinergia farmacodinâmica, aumentando o efeito anticoagulante."
+106,2,12,"Significativa","Monitorar Atentamente","Sinergia farmacodinâmica, aumentando o efeito anticoagulante."
+107,4,5,"Séria","Usar Alternativa","Bloqueio duplo do sistema renina-angiotensina aumenta risco de hipotensão e hipercalemia."
+108,4,3,"Séria","Usar Alternativa","AINEs diminuem o efeito anti-hipertensivo e podem causar deterioração da função renal."
+109,7,2,"Significativa","Monitorar Atentamente","SSRIs podem aumentar o efeito anticoagulante da Varfarina."
+110,14,15,"Significativa","Monitorar Atentamente","Ambos aumentam a sedação, com risco de depressão do SNC."
